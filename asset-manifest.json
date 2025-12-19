@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Manobharathi-M/todo-apptask.git/static/css/main.4b6f9f95.css",
+    "main.js": "/Manobharathi-M/todo-apptask.git/static/js/main.990b5760.js",
+    "static/js/453.37b40076.chunk.js": "/Manobharathi-M/todo-apptask.git/static/js/453.37b40076.chunk.js",
+    "index.html": "/Manobharathi-M/todo-apptask.git/index.html",
+    "main.4b6f9f95.css.map": "/Manobharathi-M/todo-apptask.git/static/css/main.4b6f9f95.css.map",
+    "main.990b5760.js.map": "/Manobharathi-M/todo-apptask.git/static/js/main.990b5760.js.map",
+    "453.37b40076.chunk.js.map": "/Manobharathi-M/todo-apptask.git/static/js/453.37b40076.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4b6f9f95.css",
+    "static/js/main.990b5760.js"
+  ]
+}
